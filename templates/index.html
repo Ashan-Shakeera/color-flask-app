@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Color Prediction App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 Color Prediction App</h1>
+    <p>Enter RGB values (0–255) and get the predicted color name with dataset info.</p>
+    
+    <form method="POST">
+      <label>Red (0-255):</label>
+      <input type="number" name="R" min="0" max="255" value="0" required><br>
+
+      <label>Green (0-255):</label>
+      <input type="number" name="G" min="0" max="255" value="0" required><br>
+
+      <label>Blue (0-255):</label>
+      <input type="number" name="B" min="0" max="255" value="0" required><br>
+
+      <button type="submit">Predict</button>
+    </form>
+
+    {% if color_name %}
+      <div class="result">
+        <h2>Predicted Color: <span>{{ color_name }}</span></h2>
+        <div class="color-box" style="background-color: {{ rgb }};"></div>
+        <p>RGB Value: {{ rgb }}</p>
+      </div>
+    {% endif %}
+
+    {% if matched_table %}
+      <hr>
+      <h2>📋 Matching Dataset Row</h2>
+      <div class="table-container">
+        {{ matched_table|safe }}
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>

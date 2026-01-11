@@ -1,0 +1,6 @@
+Car Brand,Model,Color Name,Hex,RGB,Region Popularity,Psychological Traits
+Toyota,Corolla,White,#FFFFFF,"255,255,255",Global,"Clean, Modern"
+Honda,Civic,Black,#000000,"0,0,0",Asia,"Luxury, Power"
+Ford,F-150,Blue,#0000FF,"0,0,255",North America,"Trust, Reliability"
+BMW,3 Series,Silver,#C0C0C0,"192,192,192",Europe,"Tech, Modern"
+Hyundai,Elantra,Red,#FF0000,"255,0,0",South America,"Passion, Speed"
